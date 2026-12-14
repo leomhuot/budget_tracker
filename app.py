@@ -1085,6 +1085,8 @@ def edit_savings_goal(goal_id):
         flash(f'Savings Goal "{new_goal_name}" updated successfully!', 'success')
         return redirect(url_for('manage_savings_goals'))
 
+    return render_template('edit_savings_goal.html', goal=goal)
+
 
 
 @app.route('/setup_2fa', methods=['GET', 'POST'])
